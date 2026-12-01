@@ -527,22 +527,30 @@ def main():
     document.getElementById('chkTraces').addEventListener('change', e => {{ showTraces = e.target.checked; rebuildGeometry(); draw(); }});
     document.getElementById('chkPCB').addEventListener('change', e => {{ showPCB = e.target.checked; rebuildGeometry(); draw(); }});
     document.getElementById('btnFlipView').addEventListener('click', () => {{ pitch = -pitch || -0.95; draw(); }});
-    document.getElementById('btnCutPreset').addEventListener('click', () => {{
-      mode = 'hub'; clipXVal = -33; clipSlider.value = -33;
-      yaw = -1.50; pitch = 0.14; dist = 88; panX = -33; panY = 14;
-      document.querySelectorAll('.mode-btn').forEach(x => x.classList.toggle('active', x.dataset.mode === 'hub'));
+    function applyPreset(key, pushHash = true) {{
+      if (key === 'cutaway') {{
+        mode = 'hub'; sliderVal = 0; actionSlider.value = 0; clipXVal = -33; clipSlider.value = -33;
+        yaw = -1.50; pitch = 0.14; dist = 88; panX = -33; panY = 14;
+        document.querySelectorAll('.mode-btn').forEach(x => x.classList.toggle('active', x.dataset.mode === 'hub'));
+      }} else {{
+        const valid = ['hub', 'hub_pcb', 'tile_pcb', 'tile', 'holder'];
+        mode = valid.includes(key) ? key : 'hub';
+        sliderVal = (mode === 'tile') ? 45 : 0; actionSlider.value = sliderVal;
+        clipXVal = 75; clipSlider.value = 75;
+        document.querySelectorAll('.mode-btn').forEach(x => x.classList.toggle('active', x.dataset.mode === mode));
+        resetCam();
+      }}
+      if (pushHash) history.replaceState(null, '', '#' + key);
       updateLabels(); rebuildGeometry(); draw();
-    }});
+    }}
+    document.getElementById('btnCutPreset').addEventListener('click', () => applyPreset('cutaway'));
     document.getElementById('btnResetCam').addEventListener('click', () => {{ clipXVal = 75; clipSlider.value = 75; resetCam(); updateLabels(); draw(); }});
     document.querySelectorAll('.mode-btn').forEach(b => {{
-      b.addEventListener('click', () => {{
-        mode = b.dataset.mode; sliderVal = (mode === 'tile') ? 45 : 0; actionSlider.value = sliderVal; clipXVal = 75; clipSlider.value = 75;
-        document.querySelectorAll('.mode-btn').forEach(x => x.classList.toggle('active', x === b));
-        resetCam(); updateLabels(); rebuildGeometry(); draw();
-      }});
+      b.addEventListener('click', () => applyPreset(b.dataset.mode));
     }});
+    window.addEventListener('hashchange', () => applyPreset(location.hash.slice(1) || 'hub', false));
     window.addEventListener('resize', draw);
-    resetCam(); updateLabels(); rebuildGeometry(); draw();
+    applyPreset(location.hash.slice(1) || 'hub', false);
   </script>
 </body>
 </html>

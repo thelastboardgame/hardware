@@ -7,22 +7,25 @@
 
 Open mechanical CAD, two-layer PCBs, 3D assemblies, and sync firmware for **The Last Board Game** — a tabletop game system built around **battery-free square colour e-paper tiles** and a **desktop USB-C / Bluetooth edge-socket sync tray**.
 
-- **Interactive 3D CAD & PCB Inspector:** [thelastboardgame.github.io/hardware](https://thelastboardgame.github.io/hardware/) *(also available offline at [`docs/index.html`](docs/index.html))*
+> ### [Open Interactive 3D CAD & PCB Viewer &rarr;](https://thelastboardgame.github.io/hardware/)
+> Orbit, slice, and explode the watertight STL shells and routed two-layer Gerber copper traces directly in your browser via GitHub Pages (desktop & mobile, zero install):
+> **[16-Slot Sync Hub](https://thelastboardgame.github.io/hardware/#hub)** &middot; **[Exploded Tile](https://thelastboardgame.github.io/hardware/#tile)** &middot; **[5-Pin Socket Cutaway](https://thelastboardgame.github.io/hardware/#cutaway)** &middot; **[Hub PCB](https://thelastboardgame.github.io/hardware/#hub_pcb)** &middot; **[Tile T-Tab PCB](https://thelastboardgame.github.io/hardware/#tile_pcb)** &middot; **[Modular Racks](https://thelastboardgame.github.io/hardware/#holder)**
+
 - **Project Website:** [thelastboardgame.com](https://thelastboardgame.com/)
 - **Game Library (Play Online):** [play.thelastboardgame.com](https://play.thelastboardgame.com/)
 - **Design Studio (Create Games):** [create.thelastboardgame.com](https://create.thelastboardgame.com/)
 
 ---
 
-## `v3` Reference Architecture
+## `v3` Reference Architecture *(click any view to inspect in 3D)*
 
-| Tabletop Set & 16-Slot Sync Hub | Exploded 4-Layer `63 × 63 × 3 mm` Tile |
+| [Tabletop Set & 16-Slot Sync Hub &rarr;](https://thelastboardgame.github.io/hardware/#hub) | [Exploded 4-Layer `63 × 63 × 3 mm` Tile &rarr;](https://thelastboardgame.github.io/hardware/#tile) |
 | :---: | :---: |
-| ![Sync Hub & Tiles](renders/hero_table_hub_v1.png) | ![Exploded Tile](renders/tile_exploded_v1.png) |
+| [![Sync Hub & Tiles](renders/hero_table_hub_v1.png)](https://thelastboardgame.github.io/hardware/#hub) | [![Exploded Tile](renders/tile_exploded_v1.png)](https://thelastboardgame.github.io/hardware/#tile) |
 
-| 5-Pin Dual-Beam Edge-Socket Cutaway | Routed `84 × 86 mm` Hub & Stepped T-Tab PCBs |
+| [5-Pin Dual-Beam Edge-Socket Cutaway &rarr;](https://thelastboardgame.github.io/hardware/#cutaway) | [Routed `84 × 86 mm` Hub & Stepped T-Tab PCBs &rarr;](https://thelastboardgame.github.io/hardware/#hub_pcb) |
 | :---: | :---: |
-| ![Socket Cutaway](renders/slot_edge_socket_cutaway_v1.png) | ![Routed PCBs](renders/review_01_hub_and_carrier_pcbs_v2.png) |
+| [![Socket Cutaway](renders/slot_edge_socket_cutaway_v1.png)](https://thelastboardgame.github.io/hardware/#cutaway) | [![Routed PCBs](renders/review_01_hub_and_carrier_pcbs_v2.png)](https://thelastboardgame.github.io/hardware/#hub_pcb) |
 
 ![16-Tile Loaded Sync Hub & Modular Racks Scale Reference](renders/review_02_full_16tile_box_scale_v2.png)
 
