@@ -1,0 +1,9 @@
+Comment,Designator,Footprint,LCSC Part #
+24-Pin 0.5mm Dual-Use SMT ZIF Connector (populate for F17 ZIF; DNP for F16 hot-bar),J1,FPC-0.5-24P,C2856812
+1uF 50V X5R 0603 MLCC (JD79665 Booster),"C1,C2,C3,C4,C5,C6,C7,C8,C9",0603,C29966
+100nF 16V X7R 0603 MLCC (Local Power-On Reset),C_RST,0603,C14663
+10k 1% 0603 Resistor (Local Power-On Reset),R_RST,0603,C25804
+0.47R 1% 0603 Sense Resistor (RESE),R1,0603,C23186
+BAT54S Dual Series 30V Schottky Barrier Diode,D1,SOT-23,C8598
+AO3400A 30V N-MOSFET (GDR),Q1,SOT-23,C20917
+47uH 0805 Multilayer Power Inductor,L1,0805,C1046

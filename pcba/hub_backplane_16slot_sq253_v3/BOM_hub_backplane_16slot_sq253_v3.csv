@@ -1,0 +1,14 @@
+Comment,Designator,Footprint,LCSC Part #
+ESP32-C3-MINI-1-N4 Wi-Fi/BLE5/Native-USB MCU,U1,ESP32-C3-MINI-1,C2838502
+USB Type-C 16-Pin SMD Receptacle (HRO TYPE-C-31-M-12),J_USB,USB-C-SMD-16P,C165948
+AMS1117-3.3 1A LDO Regulator,U2,SOT-223,C6186
+AO3401A 30V P-Channel MOSFET (Switched 3V3_EPD Reset/Sleep),Q_PWR,SOT-23,C15127
+74HC595D 8-Bit Shift Register (16x CS#),"U3,U4",SOIC-16,C5947
+5-Pos 2.00mm Dual-Beam Vertical SMD Card-Edge Socket,J_S1..J_S16 (16 pcs),CONN-EDGE-5P-2.0-SMD,C2906241
+"3x4x1.8mm SMD Tactile Pushbutton (BOOT, RESET)","SW_BOOT,SW_RST",SW-SMD-3x4,C318884
+1.0R 1% 0603 Current-Sense Shunt Resistor (ADC BUSY Detect),R_SHUNT,0603,C25087
+5.1k 1% 0603 Resistor (USB-C CC1/CC2),"R_CC1,R_CC2",0603,C23186
+"10k 1% 0603 Pull-Up Resistor (EN, Q_PWR Gate)","R_EN,R_PGATE",0603,C25804
+100nF 16V 0603 Filter Capacitor (ISENSE),C_ISNS,0603,C14663
+1uF 16V 0603 Capacitor (EN Auto-Reset RC),C_EN,0603,C15849
+10uF 16V 0805 Decoupling Capacitor,"C_IN,C_OUT,C_ESP",0805,C15850
